@@ -1,0 +1,42 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+*-venv/
+NEW-VENV/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Generated output and full (non-sample) data
+output/
+data/
+*Ballots - XLSX*/
+*.zip
+~$*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+tempCodeRunnerFile.py

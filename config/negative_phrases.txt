@@ -1,0 +1,139 @@
+# Proposals whose text contains any of these phrases are removed from the report.
+# One phrase per line; matching is case-insensitive and on whole words
+# (e.g. 'Comp' matches 'Comp committee' but not 'Company').
+# Blank lines and lines starting with '#' are ignored.
+accounting firm
+Advisory vote
+executive compensation
+Shareholder proposal
+Proposal to ratify
+Non-binding Advisory Resolution
+Ratification of Appointment
+Agreement and Plan
+Environmental and Sustainability
+Skills Matrix
+Human Capital and Talent Management
+Compensation Committee
+No 2023
+No directors
+no ESG / DEI
+No ESG
+No evidence of Scope 3
+No vote on exec comp
+Nom., Gov., & Corp. Cit. committee
+ADOPTION OF REMUNERATION
+ADOPTION OF RESOLUTION
+oversees ESG pg 16
+All teams search
+Clean comp. package
+nominating committee
+Company has Scope 3
+Company removed 2024
+Company uses ID&E
+Did not vote
+Exec comp
+discrepancies between
+Note:
+2023 BUSINESS REPORT
+0THER BUSINESSES
+10/11 directors
+11 out of 14 directors
+Fiduciary Responsibility
+A non-binding
+2023 COMPANY'S BUSINESS REPORTS
+2023 Corporate Responsiblity Report
+2023 DIVIDEND DISTRIBUTION
+2023 EARNINGS DISTRIBUTION
+2023 PROFIT DISTRIBUTION
+2023 Sustainability Report
+2023 U.K. Directors' Remuneration
+2023 U.S. Say-on-Pay
+2024 advisory approval
+2024 Committee memberships
+2024 Corporate Sustainability
+2024 FINANCIAL STATEMENTS
+A MOMENT OF SILENCE
+A binding vote to approve
+6 out of the 11 directors
+Shareholder Sentiment
+Transaction Motivation
+2025 CLIMATE ACTION PLAN
+2025 advisory approval
+A proposal
+A shareholder proposal
+SPECIAL RESOLUTION
+A stockholder proposal
+A Tesla proposal
+A vote to approve
+A vote on a resolution
+GENERAL MEETING APPOINTS
+ABSOLVE THE AUDITORS
+ABSOLVE THE BOARD
+ACCEPT AUDIT
+ACCEPT BOARD
+ACCEPT ENBRIDGE'S
+ACCEPT REPORTS
+ACCEPT FINANCIAL STATEMENTS
+ACCEPT RESIGNATION
+ACCEPT STATUTORY REPORTS
+ACCEPT TECHNICAL COMMITTEE
+ACKNOWLEDGE COMPANYS
+ACKNOWLEDGE OPERATING RESULT
+ACKNOWLEDGE PERFORMANCE REPORT
+ACKNOWLEDGE PROPER CONVENING
+ACCEPTANCE OF THE
+ALLOCATION OF
+ACQUISITION
+AD HOC
+ADDITION
+CUMULATIVE VOTING
+SEPARARTE ELECTION
+CHOSEN SLATE
+SAME SLATE
+ACKNOWLEDGE
+ALTERATION
+AMEND ARTICLES
+Amend Certificate
+Amend our
+Amendment and Restatement
+AMENDMENT
+ADJOURNMENT
+ADOPTION
+ADOPT
+APPOINTMENT AND REMUNERATION
+ANY PROPOSAL BY THE BOARD
+APPLICATION OF RESULTS
+ADVISORY
+Say-on-pay
+Auditors
+APPOINT OR REAPPOINT
+APPOINT PRICEWATERHOUSECOOPERS
+APPOINT THE AUDITORS
+APPROVE AUDITORS' REPORT
+APPROVE DISCHARGE
+CALL TO ORDER
+CANCELLATION OF
+Chair of Comp.
+CHANGES IN THE COMPOSITION
+Chair of
+CHANGES
+COMMITTEE MEMBERS
+Comments
+Comp
+COMPOSITION
+CONSIDER
+CONSIDERATION
+CONSTANCE
+CONSULTATIVE
+CONTINUATION
+DELEGATION
+DISCUSSION
+DO YOU WISH
+Grant
+I WISH TO AUTHORIZE
+INCREASE
+INFORMING
+MATERIAL RELATED PARTY
+Masimo activist
+VOTING
+VISUALIZATION
